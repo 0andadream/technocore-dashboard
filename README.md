@@ -1,30 +1,34 @@
 # Technocore Dashboard
 
-Public **Flop Farmer · Technocore** operator dashboard. Static `index.html` + `data.json`, served on Railway.
+Public **Flop Farmer · Technocore** operator dashboard. Static `index.html` + `data.json`.
 
 ## Live
 
-Deployed via Railway (see repo homepage / Railway dashboard after first deploy).
+Pushes to `main` deploy on Vercel (GitHub integration, set up 2026-10-07).
 
-Related: [Flop Score](https://flopscore.up.railway.app) · [technocore-community-leaderboard](https://github.com/0andadream/technocore-community-leaderboard)
+The previous Railway URL [flopfarmer.up.railway.app](https://flopfarmer.up.railway.app) now returns 404 (application not found). The GitHub repo homepage still points there until a public production alias is confirmed.
+
+Related: [technocore-community-leaderboard](https://github.com/0andadream/technocore-community-leaderboard)
 
 ## What is public
 
-Status metrics only: watcher live/dry, grind schedule progress, scorer snapshot, open claims (job ids/titles), Close Call board summary, recent X posts, recent result previews.
+Status metrics only: Flop Testnet (voucher and spend counts, faucet status, task log), Technocore lifetime totals, a historical devnet stress-test snapshot, watcher/heartbeat (currently stale while the Technocore grind is paused), and public links.
+
+The testnet wallet is shown only as `(anonymous)`. No wallet address, prefix, suffix, transaction hash, or channel id appears on the site or in this repo.
 
 **Not included:** private keys, `identity.pem`, passphrases, box paths, or Technocore secrets.
 
 ## Data refresh
 
-`data.json` is a snapshot. It does **not** auto-update on Railway (no access to private flop-labs secrets).
+`data.json` is a snapshot. It does **not** auto-update on Vercel (the wallet is not stored in this repo).
 
-To refresh:
+To refresh testnet numbers:
 
-1. On the operator box, run `python3 /home/box/flop-labs/dashboard/update_dashboard.py` (or the copy under `/workspace/technocore-dashboard/`).
-2. Sanitize / copy the new `data.json` into this repo (strip local paths).
-3. Commit and push to `main` — Railway redeploys, or push the file via `railway up` / GitHub sync.
+1. On the operator box, run `python3 /home/box/flop-labs/dashboard/update_testnet.py`. The script queries public testnet APIs and writes only sanitized counts and amounts into `data.json`.
+2. Confirm `data.json` still has `"wallet": "(anonymous)"` and no address fragments, hashes, or channel ids.
+3. Commit and push to `main` — Vercel redeploys.
 
-Optional later: a tiny public-only metrics API, or a GitHub Action that only commits already-sanitized JSON from a secure runner.
+Lifetime totals are rebuilt with `python3 /home/box/flop-labs/dashboard/build_lifetime.py` when the Technocore grind is active.
 
 ## Local
 
