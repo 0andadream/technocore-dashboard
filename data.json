@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 14:16 WAT",
-  "generated_epoch": 1796303788,
+  "generated_at": "2026-12-03 14:53 WAT",
+  "generated_epoch": 1796306015,
   "tz": "Africa/Lagos (WAT, UTC+1)",
   "watcher": {
     "pid": 78177,
@@ -988,12 +988,12 @@
       "refill_status": "granted"
     },
     "sessions_settled": 12,
-    "flop_spent": 10.0549,
+    "flop_spent": 10.2829,
     "agent_vouchers": 9.6,
-    "network_agent_vouchers": 2321398.73,
-    "balance_flop": 9.9451,
+    "network_agent_vouchers": 2337255.2,
+    "balance_flop": 9.7171,
     "balance_src": "flopmesh live",
-    "updated_wat": "2026-12-03 14:16 WAT",
+    "updated_wat": "2026-12-03 14:53 WAT",
     "task_log": [
       {
         "wat": "2026-11-25 18:21 WAT",
