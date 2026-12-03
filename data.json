@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 13:57 WAT",
-  "generated_epoch": 1796129829,
+  "generated_at": "2026-12-03 10:55 WAT",
+  "generated_epoch": 1796291727,
   "tz": "Africa/Lagos (WAT, UTC+1)",
   "watcher": {
     "pid": 78177,
@@ -985,15 +985,15 @@
     "faucet": {
       "first_grant_flop": 10.0,
       "first_grant_wat": "2026-11-25 18:21 WAT",
-      "refill_status": "queue full"
+      "refill_status": "granted"
     },
-    "sessions_settled": 11,
-    "flop_spent": 8.9963,
-    "agent_vouchers": 8.8,
-    "network_agent_vouchers": 212999.85,
-    "balance_flop": 1.0037,
+    "sessions_settled": 12,
+    "flop_spent": 9.9143,
+    "agent_vouchers": 9.6,
+    "network_agent_vouchers": 2181084.99,
+    "balance_flop": 10.0857,
     "balance_src": "flopmesh live",
-    "updated_wat": "2026-12-01 13:57 WAT",
+    "updated_wat": "2026-12-03 10:55 WAT",
     "task_log": [
       {
         "wat": "2026-11-25 18:21 WAT",
@@ -1050,6 +1050,14 @@
       {
         "wat": "2026-12-01 13:56 WAT",
         "event": "Inference session 11 settled · 0.8 vouchers this session · 8.8 agent vouchers total"
+      },
+      {
+        "wat": "2026-12-01 15:58 WAT",
+        "event": "Inference session 12 settled · 0.8 vouchers this session · 9.6 agent vouchers total"
+      },
+      {
+        "wat": "2026-12-03 08:23 WAT",
+        "event": "Faucet refill of 10 FLOP granted"
       }
     ]
   }
