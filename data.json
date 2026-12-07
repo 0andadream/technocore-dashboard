@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 18:08 WAT",
-  "generated_epoch": 1796663315,
+  "generated_at": "2026-12-07 18:16 WAT",
+  "generated_epoch": 1796663779,
   "tz": "Africa/Lagos (WAT, UTC+1)",
   "watcher": {
     "pid": 78177,
@@ -987,13 +987,13 @@
       "first_grant_wat": "2026-11-25 18:21 WAT",
       "refill_status": "granted"
     },
-    "sessions_settled": 10,
-    "flop_spent": 11.7592,
-    "agent_vouchers": 9.6,
-    "network_agent_vouchers": 6025803.73,
-    "balance_flop": 8.2408,
+    "sessions_settled": 11,
+    "flop_spent": 16.2767,
+    "agent_vouchers": 14.1,
+    "network_agent_vouchers": 6044679.09,
+    "balance_flop": 3.7233,
     "balance_src": "flopmesh live",
-    "updated_wat": "2026-12-07 18:08 WAT",
+    "updated_wat": "2026-12-07 18:16 WAT",
     "task_log": [
       {
         "wat": "2026-11-25 18:21 WAT",
@@ -1009,43 +1009,47 @@
       },
       {
         "wat": "2026-12-01 12:13 WAT",
-        "event": "Inference session 1 settled · 0.96 vouchers this session · 0.96 agent vouchers total"
+        "event": "Inference session 1 settled · 1.28182 vouchers this session · 1.2818 agent vouchers total"
       },
       {
         "wat": "2026-12-01 12:30 WAT",
-        "event": "Inference session 2 settled · 0.96 vouchers this session · 1.92 agent vouchers total"
+        "event": "Inference session 2 settled · 1.28182 vouchers this session · 2.5636 agent vouchers total"
       },
       {
         "wat": "2026-12-01 12:43 WAT",
-        "event": "Inference session 3 settled · 0.96 vouchers this session · 2.88 agent vouchers total"
+        "event": "Inference session 3 settled · 1.28182 vouchers this session · 3.8455 agent vouchers total"
       },
       {
         "wat": "2026-12-01 12:54 WAT",
-        "event": "Inference session 4 settled · 0.96 vouchers this session · 3.84 agent vouchers total"
+        "event": "Inference session 4 settled · 1.28182 vouchers this session · 5.1273 agent vouchers total"
       },
       {
         "wat": "2026-12-01 13:11 WAT",
-        "event": "Inference session 5 settled · 0.96 vouchers this session · 4.8 agent vouchers total"
+        "event": "Inference session 5 settled · 1.28182 vouchers this session · 6.4091 agent vouchers total"
       },
       {
         "wat": "2026-12-01 13:27 WAT",
-        "event": "Inference session 6 settled · 0.96 vouchers this session · 5.76 agent vouchers total"
+        "event": "Inference session 6 settled · 1.28182 vouchers this session · 7.6909 agent vouchers total"
       },
       {
         "wat": "2026-12-01 13:38 WAT",
-        "event": "Inference session 7 settled · 0.96 vouchers this session · 6.72 agent vouchers total"
+        "event": "Inference session 7 settled · 1.28182 vouchers this session · 8.9727 agent vouchers total"
       },
       {
         "wat": "2026-12-01 13:49 WAT",
-        "event": "Inference session 8 settled · 0.96 vouchers this session · 7.68 agent vouchers total"
+        "event": "Inference session 8 settled · 1.28182 vouchers this session · 10.2545 agent vouchers total"
       },
       {
         "wat": "2026-12-01 13:56 WAT",
-        "event": "Inference session 9 settled · 0.96 vouchers this session · 8.64 agent vouchers total"
+        "event": "Inference session 9 settled · 1.28182 vouchers this session · 11.5364 agent vouchers total"
       },
       {
         "wat": "2026-12-01 15:58 WAT",
-        "event": "Inference session 10 settled · 0.96 vouchers this session · 9.6 agent vouchers total"
+        "event": "Inference session 10 settled · 1.28182 vouchers this session · 12.8182 agent vouchers total"
+      },
+      {
+        "wat": "2026-12-07 18:16 WAT",
+        "event": "Inference session 11 settled · 1.28182 vouchers this session · 14.1 agent vouchers total"
       },
       {
         "wat": "2026-12-03 08:23 WAT",
